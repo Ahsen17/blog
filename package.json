@@ -1,0 +1,13 @@
+{
+  "name": "blog",
+  "version": "0.1.0",
+  "description": "File-based personal blog built with native Node.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
